@@ -1,0 +1,17 @@
+{
+  "name": "@ada-intelligence/extension",
+  "version": "0.1.0",
+  "description": "Ada Browser Extension for Chrome/Edge/Firefox",
+  "scripts": {
+    "build": "rollup -c",
+    "watch": "rollup -c -w",
+    "test": "jest"
+  },
+  "keywords": ["ada", "automation", "browser", "extension"],
+  "author": "Ada Intelligence",
+  "license": "MIT",
+  "devDependencies": {
+    "@rollup/plugin-node-resolve": "^15.0.0",
+    "rollup": "^3.0.0"
+  }
+}
