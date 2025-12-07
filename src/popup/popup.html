@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Ada Extension</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🛡️ Ada Privacy</h1>
+      <div class="subtitle">Pattern Learning + Privacy Control</div>
+    </header>
+
+    <!-- Privacy Mode Slider -->
+    <section class="privacy-mode">
+      <h2>Privacy Mode</h2>
+      <div class="slider-container">
+        <div class="slider-track">
+          <div class="slider-labels">
+            <span class="label" data-mode="earn">Earn</span>
+            <span class="label" data-mode="balanced">Balanced</span>
+            <span class="label" data-mode="ghost">Ghost</span>
+          </div>
+          <div class="slider-buttons">
+            <button class="mode-btn" data-mode="earn" title="Minimal privacy - Allow tracking for personalization">
+              💰
+            </button>
+            <button class="mode-btn active" data-mode="balanced" title="Balanced protection - Recommended">
+              ⚖️
+            </button>
+            <button class="mode-btn" data-mode="ghost" title="Maximum privacy - Block everything">
+              👻
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="mode-description" id="modeDescription">
+        Balanced protection - Recommended for most users
+      </div>
+    </section>
+
+    <!-- Statistics -->
+    <section class="stats">
+      <h2>Statistics</h2>
+      <div class="stat-grid">
+        <div class="stat-item">
+          <div class="stat-value" id="patternCount">0</div>
+          <div class="stat-label">Patterns Learned</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value" id="cookieCount">0</div>
+          <div class="stat-label">Cookies Burned</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value" id="trackerCount">0</div>
+          <div class="stat-label">Trackers Blocked</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy Controls -->
+    <section class="controls">
+      <h2>Quick Actions</h2>
+      <button id="burnCookies" class="action-btn">
+        🔥 Burn Cookies Now
+      </button>
+      <button id="viewPatterns" class="action-btn">
+        📊 View Patterns
+      </button>
+      <button id="exportData" class="action-btn">
+        💾 Export Data
+      </button>
+    </section>
+
+    <!-- Privacy Features Status -->
+    <section class="features">
+      <h2>Privacy Features</h2>
+      <div class="feature-list">
+        <div class="feature-item">
+          <div class="feature-name">
+            <span class="icon">🍪</span>
+            Cookie Burner
+          </div>
+          <div class="feature-status" id="cookieBurnerStatus">
+            <span class="status-indicator active"></span>
+            <span class="status-text">Active</span>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-name">
+            <span class="icon">🚫</span>
+            Tracker Blocker
+          </div>
+          <div class="feature-status" id="trackerBlockerStatus">
+            <span class="status-indicator active"></span>
+            <span class="status-text">Active</span>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-name">
+            <span class="icon">🎭</span>
+            Fingerprint Defender
+          </div>
+          <div class="feature-status" id="fingerprintStatus">
+            <span class="status-indicator active"></span>
+            <span class="status-text">Moderate</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="version">v0.1.0 MVP</div>
+      <a href="#" id="openSettings">Settings</a>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
